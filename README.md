@@ -126,4 +126,4 @@ The analysis evaluates:
 - Feedforward control improves tracking performance when the model is accurate.
 ## tools
 - Matlab
-- simulink
+- Simulink
